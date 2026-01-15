@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  /* Enforce Dark Mode by default */
+  --background: #0F172A; /* Deep Slate/Black */
+  --foreground: #F8FAFC; /* Slate 50 */
+  
+  --dagz-blue: #3B82F6; /* Neon Blue */
+  --dagz-green: #10B981; /* Emerald Green */
+  --dagz-border: #1E293B; /* Slate 800 */
+  --dagz-surface: #1E293B;
+  --dagz-surface-highlight: #334155;
+  
+  --font-inter: Inter, sans-serif;
+  --font-geist-mono: monospace; /* Will be overridden by layout variable */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  
+  --color-dagz-bg: var(--background);
+  --color-dagz-blue: var(--dagz-blue);
+  --color-dagz-green: var(--dagz-green);
+  --color-dagz-border: var(--dagz-border);
+  --color-dagz-surface: var(--dagz-surface);
+  --color-dagz-surface-highlight: var(--dagz-surface-highlight);
+
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
